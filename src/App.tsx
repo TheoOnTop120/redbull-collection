@@ -27,8 +27,6 @@ type Can = {
 };
 
 const official = 'https://www.redbull.com/gb-en/energydrink/products/';
-const imageBase =
-  'https://www.redbull.com/energydrink/v1/resources/storyblok/images/f/287059/528x1348/';
 const cans: Can[] = [
   {
     id: 'original-250',
@@ -39,7 +37,7 @@ const cans: Can[] = [
     color: '#237fce',
     colorName: 'Bleu',
     colorRank: 4,
-    image: `${imageBase}53e078bcb9/gb_ed_250ml_energy-drink_country_rgb__cold_closed_front_com_full.png/m/400x0`,
+    image: '/cans/original-250.png',
     source: `${official}red-bull-energy-drink`,
   },
   {
@@ -51,7 +49,7 @@ const cans: Can[] = [
     color: '#d9dce1',
     colorName: 'Argent',
     colorRank: 6,
-    image: `${imageBase}4b21f6a617/gb_sf_250ml_sugarfree_country_rgb__cold_closed_front_com_full.png/m/400x0`,
+    image: '/cans/sugarfree-250.png',
     source: `${official}red-bull-sugarfree`,
     sugarfree: true,
   },
@@ -64,7 +62,7 @@ const cans: Can[] = [
     color: '#343e48',
     colorName: 'Gris',
     colorRank: 7,
-    image: `${imageBase}e4d03d54d0/int_zr_250ml_energy-drink_country__cold_closed_front_com_full.png/m/400x0`,
+    image: '/cans/zero-250.png',
     source: `${official}red-bull-zero`,
     sugarfree: true,
   },
@@ -77,7 +75,7 @@ const cans: Can[] = [
     color: '#d84145',
     colorName: 'Rouge',
     colorRank: 0,
-    image: `${imageBase}f2a9093e5b/gb_wm_250ml_the-red-edition_country_rgb_master_cold_closed_front_com_full.png/m/400x0`,
+    image: '/cans/red-watermelon-250.png',
     source: `${official}red-bull-red-edition`,
   },
   {
@@ -89,8 +87,7 @@ const cans: Can[] = [
     color: '#e5c335',
     colorName: 'Jaune',
     colorRank: 2,
-    image:
-      'https://www.redbull.com/energydrink/v1/resources/storyblok/images/f/287059/870x2200/15dc879613/gb_sl_250ml_ac_the-yellow-edition_country_rgb_advertising-can_cold_closed_front_com_25.png/m/400x0',
+    image: '/cans/yellow-citrus-250.png',
     source: `${official}red-bull-yellow-edition`,
   },
   {
@@ -102,7 +99,7 @@ const cans: Can[] = [
     color: '#e6b83d',
     colorName: 'Or',
     colorRank: 1,
-    image: `${imageBase}6684e26f2e/gb_yl_250ml_the-tropical-edition_country_rgb__cold_closed_front_com_full.png/m/400x0`,
+    image: '/cans/tropical-fruits-250.png',
     source: `${official}red-bull-tropical-edition`,
   },
   {
@@ -114,7 +111,7 @@ const cans: Can[] = [
     color: '#e48747',
     colorName: 'Corail',
     colorRank: 1.5,
-    image: `${imageBase}52dfdb8e0d/gb_as_250ml_the-apricot-edition_country_rgb_master_cold_closed_front_com_full.png/m/400x0`,
+    image: '/cans/apricot-strawberry-250.png',
     source: `${official}red-bull-apricot-edition`,
   },
   {
@@ -126,7 +123,7 @@ const cans: Can[] = [
     color: '#b04a62',
     colorName: 'Rose',
     colorRank: 0.5,
-    image: `${imageBase}92fd5d883a/gb_pc_250ml_the-ruby-edition_country_rgb__cold_closed_front_com_full.png/m/400x0`,
+    image: '/cans/ruby-pear-250.png',
     source: `${official}red-bull-ruby-edition`,
   },
   {
@@ -138,7 +135,7 @@ const cans: Can[] = [
     color: '#bb3449',
     colorName: 'Rouge cerise',
     colorRank: 0.25,
-    image: `${imageBase}e643a7985c/gb_cs_250ml_ac_the-cherry-edition_country_rgb_packrq-5105_cold_closed_front_com_full.png/m/400x0`,
+    image: '/cans/cherry-sakura-250.png',
     source: `${official}red-bull-cherry-edition`,
   },
   {
@@ -150,7 +147,7 @@ const cans: Can[] = [
     color: '#9eae46',
     colorName: 'Vert olive',
     colorRank: 3,
-    image: `${imageBase}929a8c5e48/gb_fai_250ml_ac_the-apple-edition_country_rgb_packrq-3953_cold_closed_front_com_full.png/m/400x0`,
+    image: '/cans/apple-ginger-250.png',
     source: `${official}red-bull-apple-edition`,
   },
   {
@@ -162,7 +159,7 @@ const cans: Can[] = [
     color: '#58a56e',
     colorName: 'Vert',
     colorRank: 3.5,
-    image: `${imageBase}c7434fa576/gb_ce_250ml_the-green-edition_country_rgb_packrq-1726_cold_closed_front_com_full.png/m/400x0`,
+    image: '/cans/green-curuba-250.png',
     source: `${official}red-bull-green-edition`,
   },
   {
@@ -174,7 +171,7 @@ const cans: Can[] = [
     color: '#e4dfd2',
     colorName: 'Blanc',
     colorRank: 5,
-    image: `${imageBase}d9e83d7f40/gb_cc_250ml_the-coconut-edition_country_rgb__cold_closed_front_com_full.png/m/400x0`,
+    image: '/cans/coconut-berry-250.png',
     source: `${official}red-bull-coconut-edition`,
   },
   {
@@ -186,7 +183,7 @@ const cans: Can[] = [
     color: '#398bc5',
     colorName: 'Bleu',
     colorRank: 4.5,
-    image: null,
+    image: '/cans/blue-juneberry-250.png',
     source: `${official}red-bull-blue-edition`,
   },
   {
@@ -198,8 +195,7 @@ const cans: Can[] = [
     color: '#d9a8bd',
     colorName: 'Rose pâle',
     colorRank: 0.75,
-    image:
-      'https://www.redbull.com/energydrink/v1/resources/storyblok/images/f/287059/870x2200/135dbb61e5/gb_pb_250ml_ac_the-winter-edition_country_rgb_packrq-4708_cold_closed_front_com_25.png/m/400x0',
+    image: '/cans/winter-pistachio-250.png',
     source: `${official}red-bull-winter-edition`,
   },
   {
@@ -211,8 +207,7 @@ const cans: Can[] = [
     color: '#8bb8d1',
     colorName: 'Bleu glacier',
     colorRank: 5.5,
-    image:
-      'https://www.redbull.com/energydrink/v1/resources/storyblok/images/f/287059/870x2200/1f9a6d3121/gb_gi_250ml_ac_the-glacier-edition_country_rgb_packrq-4790_cold_closed_front_com_25.png/m/400x0',
+    image: '/cans/glacier-raspberry-250.png',
     source: `${official}red-bull-glacier-edition`,
   },
   {
@@ -224,7 +219,7 @@ const cans: Can[] = [
     color: '#e6a1a0',
     colorName: 'Pêche',
     colorRank: 0.8,
-    image: null,
+    image: '/cans/peach-white-250.png',
     source: `${official}red-bull-peach-edition`,
   },
   {
@@ -236,7 +231,7 @@ const cans: Can[] = [
     color: '#9bb7dd',
     colorName: 'Bleu glacier',
     colorRank: 5.25,
-    image: null,
+    image: '/cans/ice-vanilla-250.png',
     source: `${official}red-bull-ice-edition`,
   },
   {
@@ -248,7 +243,7 @@ const cans: Can[] = [
     color: '#d9a8bd',
     colorName: 'Rose pâle',
     colorRank: 0.75,
-    image: null,
+    image: '/cans/winter-sugarfree-250.png',
     source: `${official}red-bull-winter-edition-sugarfree`,
     sugarfree: true,
   },
@@ -261,7 +256,7 @@ const cans: Can[] = [
     color: '#e5c335',
     colorName: 'Jaune',
     colorRank: 2,
-    image: null,
+    image: '/cans/yellow-sugarfree-250.png',
     source: `${official}red-bull-yellow-edition-sugarfree`,
     sugarfree: true,
   },
@@ -274,7 +269,7 @@ const cans: Can[] = [
     color: '#9eae46',
     colorName: 'Vert olive',
     colorRank: 3,
-    image: null,
+    image: '/cans/apple-sugarfree-250.png',
     source: `${official}red-bull-apple-edition-sugarfree`,
     sugarfree: true,
   },
@@ -287,7 +282,7 @@ const cans: Can[] = [
     color: '#e6a1a0',
     colorName: 'Pêche',
     colorRank: 0.8,
-    image: null,
+    image: '/cans/peach-sugarfree-250.png',
     source: `${official}red-bull-peach-edition-sugarfree`,
     sugarfree: true,
   },
@@ -300,7 +295,7 @@ const cans: Can[] = [
     color: '#9bb7dd',
     colorName: 'Bleu glacier',
     colorRank: 5.25,
-    image: null,
+    image: '/cans/ice-sugarfree-250.png',
     source: `${official}red-bull-ice-edition-sugarfree`,
     sugarfree: true,
   },
@@ -309,11 +304,11 @@ const cans: Can[] = [
     name: 'Red Bull Lilac Edition Sugarfree',
     family: 'Éditions sans sucre',
     edition: 'Lilac Edition Sugarfree',
-    flavor: 'Saveur non documentée',
+    flavor: 'Pamplemousse & baies',
     color: '#a384bd',
     colorName: 'Lilas',
     colorRank: 6.5,
-    image: null,
+    image: '/cans/lilac-sugarfree-250.png',
     source: `${official}red-bull-lilac-edition-sugarfree`,
     sugarfree: true,
   },
@@ -322,11 +317,11 @@ const cans: Can[] = [
     name: 'Red Bull Pink Edition Sugarfree',
     family: 'Éditions sans sucre',
     edition: 'Pink Edition Sugarfree',
-    flavor: 'Saveur non documentée',
+    flavor: 'Fruits des bois',
     color: '#dc8da7',
     colorName: 'Rose',
     colorRank: 0.6,
-    image: null,
+    image: '/cans/pink-sugarfree-250.png',
     source: `${official}red-bull-pink-edition-sugarfree`,
     sugarfree: true,
   },
@@ -339,7 +334,7 @@ const cans: Can[] = [
     color: '#398bc5',
     colorName: 'Bleu',
     colorRank: 4.5,
-    image: null,
+    image: '/cans/blue-sugarfree-250.png',
     source: `${official}red-bull-blue-edition-sugarfree`,
     sugarfree: true,
   },
@@ -352,7 +347,7 @@ const cans: Can[] = [
     color: '#e4dfd2',
     colorName: 'Blanc',
     colorRank: 5,
-    image: null,
+    image: '/cans/coconut-sugarfree-250.png',
     source: `${official}red-bull-coconut-edition-sugarfree`,
     sugarfree: true,
   },
@@ -365,7 +360,7 @@ const cans: Can[] = [
     color: '#58a56e',
     colorName: 'Vert',
     colorRank: 3.5,
-    image: null,
+    image: '/cans/green-sugarfree-250.png',
     source: `${official}red-bull-green-edition-sugarfree`,
     sugarfree: true,
   },
@@ -378,7 +373,7 @@ const cans: Can[] = [
     color: '#b04a62',
     colorName: 'Rose',
     colorRank: 0.5,
-    image: null,
+    image: '/cans/ruby-sugarfree-250.png',
     source: `${official}red-bull-ruby-edition-sugarfree`,
     sugarfree: true,
   },
